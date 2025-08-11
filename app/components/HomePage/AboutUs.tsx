@@ -1,4 +1,7 @@
+"use client";
+
 import { boldonseFont } from "@/app/fonts";
+import { motion } from "motion/react";
 import Card from "@/app/ui/Card";
 import Image from "next/image";
 
@@ -20,78 +23,102 @@ export default function AboutUs() {
         </p>
       </div>
       <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
-        <Card className="bg-white lg:text-right flex flex-col lg:items-end">
-          <Image
-            src={"/learn.png"}
-            alt="Learn by Doing"
-            className="mb-12"
-            width={100}
-            height={100}
-          />
-          <h3
-            className={`${boldonseFont.className} text-xl uppercase text-black mb-5`}
-          >
-            Learn by Doing
-          </h3>
-          <p className="text-neutral-500 w-[78%] leading-5">
-            This value encourages action, experimentation, and learning from
-            real-world practice rather than relying solely on theory.
-          </p>
-        </Card>
-        <Card className="bg-white lg:text-right flex flex-col lg:items-end">
-          <Image
-            src={"/build.png"}
-            alt="Learn by Doing"
-            className="mb-12"
-            width={100}
-            height={100}
-          />
-          <h3
-            className={`${boldonseFont.className} text-xl uppercase text-black mb-5`}
-          >
-            Build with Others
-          </h3>
-          <p className="text-neutral-500 w-[78%] leading-5">
-            This value encourages action, experimentation, and learning from
-            real-world practice rather than relying solely on theory.
-          </p>
-        </Card>
-        <Card className="bg-white lg:text-right flex flex-col lg:items-end">
-          <Image
-            src={"/share.png"}
-            alt="Learn by Doing"
-            className="mb-12"
-            width={100}
-            height={100}
-          />
-          <h3
-            className={`${boldonseFont.className} text-xl uppercase text-black mb-5`}
-          >
-            Sharing Knowledge
-          </h3>
-          <p className="text-neutral-500 w-[78%] leading-5">
-            This value encourages action, experimentation, and learning from
-            real-world practice rather than relying solely on theory.
-          </p>
-        </Card>
-        <Card className="bg-white lg:text-right flex flex-col lg:items-end">
-          <Image
-            src={"/celebrate.png"}
-            alt="Learn by Doing"
-            className="mb-12"
-            width={100}
-            height={100}
-          />
-          <h3
-            className={`${boldonseFont.className} text-xl uppercase text-black mb-5`}
-          >
-            Celebrate Together
-          </h3>
-          <p className="text-neutral-500 w-[78%] leading-5">
-            This value encourages action, experimentation, and learning from
-            real-world practice rather than relying solely on theory.
-          </p>
-        </Card>
+        <motion.div
+          initial={{ x: -50, opacity: 0 }}
+          whileInView={{ x: 0, opacity: 1 }}
+          viewport={{ once: true }}
+        >
+          <Card className="bg-white lg:text-right flex flex-col lg:items-end">
+            <Image
+              src={"/learn.png"}
+              alt="Learn by Doing"
+              className="mb-12"
+              width={100}
+              height={100}
+            />
+            <h3
+              className={`${boldonseFont.className} text-xl uppercase text-black mb-5`}
+            >
+              Learn by Doing
+            </h3>
+            <p className="text-neutral-500 w-[78%] leading-5">
+              This value encourages action, experimentation, and learning from
+              real-world practice rather than relying solely on theory.
+            </p>
+          </Card>
+        </motion.div>
+        <motion.div
+          initial={{ x: -50, opacity: 0 }}
+          whileInView={{ x: 0, opacity: 1 }}
+          viewport={{ once: true }}
+        >
+          <Card className="bg-white lg:text-right flex flex-col lg:items-end">
+            <Image
+              src={"/build.png"}
+              alt="Learn by Doing"
+              className="mb-12"
+              width={100}
+              height={100}
+            />
+            <h3
+              className={`${boldonseFont.className} text-xl uppercase text-black mb-5`}
+            >
+              Build with Others
+            </h3>
+            <p className="text-neutral-500 w-[78%] leading-5">
+              This value encourages action, experimentation, and learning from
+              real-world practice rather than relying solely on theory.
+            </p>
+          </Card>
+        </motion.div>
+        <motion.div
+          initial={{ x: -50, opacity: 0 }}
+          whileInView={{ x: 0, opacity: 1 }}
+          viewport={{ once: true }}
+        >
+          <Card className="bg-white lg:text-right flex flex-col lg:items-end">
+            <Image
+              src={"/share.png"}
+              alt="Learn by Doing"
+              className="mb-12"
+              width={100}
+              height={100}
+            />
+            <h3
+              className={`${boldonseFont.className} text-xl uppercase text-black mb-5`}
+            >
+              Sharing Knowledge
+            </h3>
+            <p className="text-neutral-500 w-[78%] leading-5">
+              This value encourages action, experimentation, and learning from
+              real-world practice rather than relying solely on theory.
+            </p>
+          </Card>
+        </motion.div>
+        <motion.div
+          initial={{ x: -50, opacity: 0 }}
+          whileInView={{ x: 0, opacity: 1 }}
+          viewport={{ once: true }}
+        >
+          <Card className="bg-white lg:text-right flex flex-col lg:items-end">
+            <Image
+              src={"/celebrate.png"}
+              alt="Learn by Doing"
+              className="mb-12"
+              width={100}
+              height={100}
+            />
+            <h3
+              className={`${boldonseFont.className} text-xl uppercase text-black mb-5`}
+            >
+              Celebrate Together
+            </h3>
+            <p className="text-neutral-500 w-[78%] leading-5">
+              This value encourages action, experimentation, and learning from
+              real-world practice rather than relying solely on theory.
+            </p>
+          </Card>
+        </motion.div>
       </div>
     </div>
   );
