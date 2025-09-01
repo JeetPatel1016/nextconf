@@ -7,4 +7,5 @@ export const soraFont = Sora({
 export const boldonseFont = Boldonse({
   variable: "--font-boldonse-sans",
   weight: ["400"],
+  subsets: ["latin"],
 });
